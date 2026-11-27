@@ -1,0 +1,7 @@
+png-squeeze-01 entry files vendored from make.fun's contest kit (MIT):
+- png.mjs   from kit program/generator/subject/png.mjs (unchanged)
+- scale.mjs from kit program/generator/subject/scale.mjs (unchanged)
+
+make.fun's own codec and screener are MIT-licensed; copyright make.fun
+(EZO Labs Inc.). This repository's main.ts is new code built on top of them,
+MIT licensed, see LICENSE.
